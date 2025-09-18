@@ -118,6 +118,8 @@ The landing page is fully responsive and optimized for:
 - **Benefits Cards**: Three feature cards with icons and descriptions
 - **Responsive Layout**: Mobile-first design with smooth transitions
 
+## Running version 
+Hosted on [Vercel](https://for-meditators-landing-page.vercel.app/)
 ## 📊 Analytics
 
 The app includes Vercel Analytics for tracking user interactions and page performance.
@@ -142,5 +144,7 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 - Fonts by Vercel (Geist family)
 
 ---
+
+
 
 **Built with ❤️ for a more mindful world**
